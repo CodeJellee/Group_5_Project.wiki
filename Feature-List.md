@@ -20,9 +20,14 @@ Favorites - Bonus
 Users should be able to view all of their favorite products.
 Users should be able to favorite products.
 Users should be able to delete products from their favorites.
-Bonus: Search
+
+Search - Bonus
 Users should be able to search for Products.
 Users should be able to view the results of their search.
 Bonus: Past Orders/Reorder
+Users should be able to view their past orders.
+Users should be able to reorder any of their past orders.
+
+Past Orders/Reorder - Bonus
 Users should be able to view their past orders.
 Users should be able to reorder any of their past orders.
