@@ -30,12 +30,12 @@
 # Feature: Update a Review
 **User Stories**
 
-*When a user clicks on their review, they should be able to update it.
+* When a user clicks on their review, they should be able to update it.
 
 # Feature: Delete a Review
 **User Stories**
 
-*When a user clicks on their review, they should be able to delete it.
+* When a user clicks on their review, they should be able to delete it.
 
 # Feature: View Shopping Cart
 **User Stories**
@@ -45,35 +45,35 @@
 # Feature: Add to Shopping Cart
 **User Stories**
 
-*Users should be able to add products to their shopping cart.
+* Users should be able to add products to their shopping cart.
 
 # Feature: Delete item from Shopping Cart
 **User Stories**
 
-*Users should be able to remove products from their shopping cart.
+* Users should be able to remove products from their shopping cart.
 
 # Feature: Checkout Shopping Cart
 **User Stories**
 
-*Users should be able to perform a “transaction” to complete their purchase.
+* Users should be able to perform a “transaction” to complete their purchase.
 
 # Feature: Search
 **User Stories**
 
-*Users should be able to search for Products.
-*Users should be able to view the results of their search.
+* Users should be able to search for Products.
+* Users should be able to view the results of their search.
 
 # Feature: View Favorites
 **User Stories**
 
-*Users should be able to view all of their favorite products.
+* Users should be able to view all of their favorite products.
 
 # Feature: Favorite a Product
 **User Stories**
 
-*Users should be able to favorite products.
+* Users should be able to favorite products.
 
 # Feature: View Favorites
 **User Stories**
 
-*Users should be able to delete products from their favorites.
+* Users should be able to delete products from their favorites.
